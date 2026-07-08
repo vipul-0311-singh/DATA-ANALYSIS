@@ -275,6 +275,6 @@ This project demonstrates the application of Python-based data analysis techniqu
 
 ## 👨‍💻 Author
 
-**Your Name**  
+**VIPUL KUMAR**  
 Data Analysis Intern  
 Sysslan IT Solutions
